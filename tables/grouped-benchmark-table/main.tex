@@ -1,0 +1,59 @@
+\documentclass{article}
+\usepackage[landscape,margin=18mm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{booktabs,multirow,adjustbox}
+\definecolor{AboveBaseline}{RGB}{95,160,210}
+\definecolor{BelowBaseline}{RGB}{226,140,80}
+\newcommand{\dlt}[1]{\,\textsubscript{\ensuremath{#1}}}
+\pagestyle{empty}
+
+\begin{document}
+\begin{table}[ht]
+\centering
+\caption{Synthetic accuracy scores (\%). The best score in each column is
+\textbf{bold} and the second best is \underline{underlined}. Blue and orange
+indicate scores above and below method-5, respectively. Subscripts show the
+difference from method-5 in percentage points.}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.03}
+\begin{adjustbox}{max width=0.98\textwidth}
+\begin{tabular}{l l| c c c| c c c| c c c}
+\toprule
+\multirow{2}{*}{\textbf{Category}} &
+\multicolumn{1}{l}{\multirow{2}{*}{\textbf{Method}}} &
+\multicolumn{3}{c}{\textbf{benchmark-1}} &
+\multicolumn{3}{c}{\textbf{benchmark-2}} &
+\multicolumn{3}{c}{\textbf{benchmark-3}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+& \multicolumn{1}{l}{} &
+\textbf{model-1} & \textbf{model-2} & \textbf{model-3} &
+\textbf{model-1} & \textbf{model-2} & \textbf{model-3} &
+\textbf{model-1} & \textbf{model-2} & \textbf{model-3} \\
+\midrule
+\multirow{3}{*}{\textbf{category-1}} & method-1 & \cellcolor{BelowBaseline!32}40.0\dlt{-8.0} & \cellcolor{BelowBaseline!32}43.0\dlt{-8.0} & \cellcolor{BelowBaseline!32}46.0\dlt{-8.0} & \cellcolor{BelowBaseline!32}49.0\dlt{-8.0} & \cellcolor{BelowBaseline!32}52.0\dlt{-8.0} & \cellcolor{BelowBaseline!32}55.0\dlt{-8.0} & \cellcolor{BelowBaseline!32}58.0\dlt{-8.0} & \cellcolor{BelowBaseline!32}61.0\dlt{-8.0} & \cellcolor{BelowBaseline!32}64.0\dlt{-8.0} \\
+ & method-2 & \cellcolor{BelowBaseline!26}42.0\dlt{-6.0} & \cellcolor{BelowBaseline!26}45.0\dlt{-6.0} & \cellcolor{BelowBaseline!26}48.0\dlt{-6.0} & \cellcolor{BelowBaseline!26}51.0\dlt{-6.0} & \cellcolor{BelowBaseline!26}54.0\dlt{-6.0} & \cellcolor{BelowBaseline!26}57.0\dlt{-6.0} & \cellcolor{BelowBaseline!26}60.0\dlt{-6.0} & \cellcolor{BelowBaseline!26}63.0\dlt{-6.0} & \cellcolor{BelowBaseline!26}66.0\dlt{-6.0} \\
+ & method-3 & \cellcolor{BelowBaseline!20}44.0\dlt{-4.0} & \cellcolor{BelowBaseline!20}47.0\dlt{-4.0} & \cellcolor{BelowBaseline!20}50.0\dlt{-4.0} & \cellcolor{BelowBaseline!20}53.0\dlt{-4.0} & \cellcolor{BelowBaseline!20}56.0\dlt{-4.0} & \cellcolor{BelowBaseline!20}59.0\dlt{-4.0} & \cellcolor{BelowBaseline!20}62.0\dlt{-4.0} & \cellcolor{BelowBaseline!20}65.0\dlt{-4.0} & \cellcolor{BelowBaseline!20}68.0\dlt{-4.0} \\
+\midrule
+\multirow{2}{*}{\textbf{category-2}} & method-4 & \cellcolor{BelowBaseline!14}46.0\dlt{-2.0} & \cellcolor{BelowBaseline!14}49.0\dlt{-2.0} & \cellcolor{BelowBaseline!14}52.0\dlt{-2.0} & \cellcolor{BelowBaseline!14}55.0\dlt{-2.0} & \cellcolor{BelowBaseline!14}58.0\dlt{-2.0} & \cellcolor{BelowBaseline!14}61.0\dlt{-2.0} & \cellcolor{BelowBaseline!14}64.0\dlt{-2.0} & \cellcolor{BelowBaseline!14}67.0\dlt{-2.0} & \cellcolor{BelowBaseline!14}70.0\dlt{-2.0} \\
+ & method-5 & 48.0 & 51.0 & 54.0 & 57.0 & 60.0 & 63.0 & 66.0 & 69.0 & 72.0 \\
+\midrule
+\multirow{3}{*}{\textbf{category-3}} & method-6 & \cellcolor{AboveBaseline!14}50.0\dlt{+2.0} & \cellcolor{AboveBaseline!14}53.0\dlt{+2.0} & \cellcolor{AboveBaseline!14}56.0\dlt{+2.0} & \cellcolor{AboveBaseline!14}59.0\dlt{+2.0} & \cellcolor{AboveBaseline!14}62.0\dlt{+2.0} & \cellcolor{AboveBaseline!14}65.0\dlt{+2.0} & \cellcolor{AboveBaseline!14}68.0\dlt{+2.0} & \cellcolor{AboveBaseline!14}71.0\dlt{+2.0} & \cellcolor{AboveBaseline!14}74.0\dlt{+2.0} \\
+ & method-7 & \cellcolor{AboveBaseline!20}52.0\dlt{+4.0} & \cellcolor{AboveBaseline!20}55.0\dlt{+4.0} & \cellcolor{AboveBaseline!20}58.0\dlt{+4.0} & \cellcolor{AboveBaseline!20}61.0\dlt{+4.0} & \cellcolor{AboveBaseline!20}64.0\dlt{+4.0} & \cellcolor{AboveBaseline!20}67.0\dlt{+4.0} & \cellcolor{AboveBaseline!20}70.0\dlt{+4.0} & \cellcolor{AboveBaseline!20}73.0\dlt{+4.0} & \cellcolor{AboveBaseline!20}76.0\dlt{+4.0} \\
+ & method-8 & \cellcolor{AboveBaseline!26}54.0\dlt{+6.0} & \cellcolor{AboveBaseline!26}57.0\dlt{+6.0} & \cellcolor{AboveBaseline!26}60.0\dlt{+6.0} & \cellcolor{AboveBaseline!26}63.0\dlt{+6.0} & \cellcolor{AboveBaseline!26}66.0\dlt{+6.0} & \cellcolor{AboveBaseline!26}69.0\dlt{+6.0} & \cellcolor{AboveBaseline!26}72.0\dlt{+6.0} & \cellcolor{AboveBaseline!26}75.0\dlt{+6.0} & \cellcolor{AboveBaseline!26}78.0\dlt{+6.0} \\
+\midrule
+\multirow{3}{*}{\textbf{category-4}} & method-9 & \cellcolor{AboveBaseline!32}56.0\dlt{+8.0} & \cellcolor{AboveBaseline!32}59.0\dlt{+8.0} & \cellcolor{AboveBaseline!32}62.0\dlt{+8.0} & \cellcolor{AboveBaseline!32}65.0\dlt{+8.0} & \cellcolor{AboveBaseline!32}68.0\dlt{+8.0} & \cellcolor{AboveBaseline!32}71.0\dlt{+8.0} & \cellcolor{AboveBaseline!32}74.0\dlt{+8.0} & \cellcolor{AboveBaseline!32}77.0\dlt{+8.0} & \cellcolor{AboveBaseline!32}80.0\dlt{+8.0} \\
+ & method-10 & \cellcolor{AboveBaseline!38}58.0\dlt{+10.0} & \cellcolor{AboveBaseline!38}61.0\dlt{+10.0} & \cellcolor{AboveBaseline!38}64.0\dlt{+10.0} & \cellcolor{AboveBaseline!38}67.0\dlt{+10.0} & \cellcolor{AboveBaseline!38}70.0\dlt{+10.0} & \cellcolor{AboveBaseline!38}73.0\dlt{+10.0} & \cellcolor{AboveBaseline!38}76.0\dlt{+10.0} & \cellcolor{AboveBaseline!38}79.0\dlt{+10.0} & \cellcolor{AboveBaseline!38}82.0\dlt{+10.0} \\
+ & method-11 & \cellcolor{AboveBaseline!44}60.0\dlt{+12.0} & \cellcolor{AboveBaseline!44}63.0\dlt{+12.0} & \cellcolor{AboveBaseline!44}66.0\dlt{+12.0} & \cellcolor{AboveBaseline!44}69.0\dlt{+12.0} & \cellcolor{AboveBaseline!44}72.0\dlt{+12.0} & \cellcolor{AboveBaseline!44}75.0\dlt{+12.0} & \cellcolor{AboveBaseline!44}78.0\dlt{+12.0} & \cellcolor{AboveBaseline!44}81.0\dlt{+12.0} & \cellcolor{AboveBaseline!44}84.0\dlt{+12.0} \\
+\midrule
+\multirow{3}{*}{\textbf{category-5}} & method-12 & \cellcolor{AboveBaseline!50}62.0\dlt{+14.0} & \cellcolor{AboveBaseline!50}65.0\dlt{+14.0} & \cellcolor{AboveBaseline!50}68.0\dlt{+14.0} & \cellcolor{AboveBaseline!50}71.0\dlt{+14.0} & \cellcolor{AboveBaseline!50}74.0\dlt{+14.0} & \cellcolor{AboveBaseline!50}77.0\dlt{+14.0} & \cellcolor{AboveBaseline!50}80.0\dlt{+14.0} & \cellcolor{AboveBaseline!50}83.0\dlt{+14.0} & \cellcolor{AboveBaseline!50}86.0\dlt{+14.0} \\
+ & method-13 & \cellcolor{AboveBaseline!56}64.0\dlt{+16.0} & \cellcolor{AboveBaseline!56}67.0\dlt{+16.0} & \cellcolor{AboveBaseline!56}70.0\dlt{+16.0} & \cellcolor{AboveBaseline!56}73.0\dlt{+16.0} & \cellcolor{AboveBaseline!56}76.0\dlt{+16.0} & \cellcolor{AboveBaseline!56}79.0\dlt{+16.0} & \cellcolor{AboveBaseline!56}82.0\dlt{+16.0} & \cellcolor{AboveBaseline!56}85.0\dlt{+16.0} & \cellcolor{AboveBaseline!56}88.0\dlt{+16.0} \\
+ & method-14 & \cellcolor{AboveBaseline!62}66.0\dlt{+18.0} & \cellcolor{AboveBaseline!62}69.0\dlt{+18.0} & \cellcolor{AboveBaseline!62}72.0\dlt{+18.0} & \cellcolor{AboveBaseline!62}75.0\dlt{+18.0} & \cellcolor{AboveBaseline!62}78.0\dlt{+18.0} & \cellcolor{AboveBaseline!62}81.0\dlt{+18.0} & \cellcolor{AboveBaseline!62}84.0\dlt{+18.0} & \cellcolor{AboveBaseline!62}87.0\dlt{+18.0} & \cellcolor{AboveBaseline!62}90.0\dlt{+18.0} \\
+\midrule
+\multirow{2}{*}{\textbf{category-6}} & method-15 & \cellcolor{AboveBaseline!68}\underline{68.0}\dlt{+20.0} & \cellcolor{AboveBaseline!68}\underline{71.0}\dlt{+20.0} & \cellcolor{AboveBaseline!68}\underline{74.0}\dlt{+20.0} & \cellcolor{AboveBaseline!68}\underline{77.0}\dlt{+20.0} & \cellcolor{AboveBaseline!68}\underline{80.0}\dlt{+20.0} & \cellcolor{AboveBaseline!68}\underline{83.0}\dlt{+20.0} & \cellcolor{AboveBaseline!68}\underline{86.0}\dlt{+20.0} & \cellcolor{AboveBaseline!68}\underline{89.0}\dlt{+20.0} & \cellcolor{AboveBaseline!68}\underline{92.0}\dlt{+20.0} \\
+ & method-16 & \cellcolor{AboveBaseline!74}\textbf{70.0}\dlt{+22.0} & \cellcolor{AboveBaseline!74}\textbf{73.0}\dlt{+22.0} & \cellcolor{AboveBaseline!74}\textbf{76.0}\dlt{+22.0} & \cellcolor{AboveBaseline!74}\textbf{79.0}\dlt{+22.0} & \cellcolor{AboveBaseline!74}\textbf{82.0}\dlt{+22.0} & \cellcolor{AboveBaseline!74}\textbf{85.0}\dlt{+22.0} & \cellcolor{AboveBaseline!74}\textbf{88.0}\dlt{+22.0} & \cellcolor{AboveBaseline!74}\textbf{91.0}\dlt{+22.0} & \cellcolor{AboveBaseline!74}\textbf{94.0}\dlt{+22.0} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+\end{document}
